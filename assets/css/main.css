@@ -45,6 +45,17 @@
 	--padding-m: 1em;
 	--padding-l: 1.5em;
 	--padding-xl: 2em;
+	
+	--font-size-xs: 0.8rem;
+	--font-size-s: 1rem;
+	--font-size-m: 1.167rem;
+	--font-size-l: 1.5rem;
+	--font-size-xl: 2.5rem;
+	
+	--border-radius-xs: 1px;
+	--border-radius-s: 5px;
+	--border-radius-m: 7px;
+	--border-radius-l: 10px;
 }
 
 html{
@@ -130,11 +141,11 @@ html{
 }
 
 h1{
-	font-size: 2.34rem;
+	font-size: var(--font-size-xl);
 }
 
 a,p,ul{
-	font-size: 1.167rem;
+	font-size: var(--font-size-m);
 }
 
 a,p,ul,h1,h2,h3{
@@ -160,7 +171,7 @@ img{
 }
 
 blockquote{
-	font-size: 1.167rem;
+	font-size: var(--font-size-m);
 	font-style: italic;
 	
 	color: var(--couleur-secondaire);
@@ -198,7 +209,7 @@ body{
 	display: block;
 	
 	font-family: var(--main-font);
-	font-size: 1.167rem;
+	/* font-size: var(--font-size-m); */
 	
 	background: var(--couleur-background);
 	
@@ -333,7 +344,7 @@ header a{
 /* Menu caché par défaut */
 #menuToggle ul {
 	position: absolute;
-	top: 2.3em;
+	top: 2.2em;
 	left: 0;
 	width: 100%;
 	
@@ -486,7 +497,7 @@ nav a:hover{
 	display: flex;
 	padding: var(--padding-m);
 	text-decoration: none;
-	border-radius: 7px;
+	border-radius: var(--border-radius-m);
 	text-align: center;
 	transition: 0.05s;
 	justify-content: center;
@@ -520,7 +531,7 @@ nav a:hover{
 	margin: 0 0 var(--margin-l) 0;
 	border: 0;
 	background: none;
-	font-size: 1rem;
+	font-size: var(--font-size-s);
 	font-family: var(--main-font);
 	color: var(--couleur-secondaire);
 	cursor: pointer;
@@ -561,7 +572,7 @@ nav a:hover{
 .listeAlaune-wrapper {
 	background: #373535;
 	padding: var(--padding-m);
-	border-radius: 10px;
+	border-radius: var(--border-radius-l);
 	box-shadow: 0px 10px 15px #00000080;
 }
 
@@ -619,7 +630,7 @@ nav a:hover{
 }
 
 .content div:nth-child(3) {
-	font-size: 1rem;
+	font-size: var(--font-size-s);
 }
 
 .content img{
@@ -682,8 +693,8 @@ nav a:hover{
 	width: 100%;
 	box-sizing: border-box;
 	padding: 0 var(--padding-m);
-	border-radius: 3px;
-	font-size: 1rem;
+	border-radius: var(--border-radius-s);
+	font-size: var(--font-size-s);
 }
 
 .divFormulaire textarea{
@@ -832,7 +843,7 @@ nav a:hover{
 
 .divTrombinoscope img{
 	margin: 0 0 var(--margin-s) 0;
-	border-radius: 5px;
+	border-radius: var(--border-radius-s);
 	aspect-ratio: 1/1;
 }
 
@@ -846,7 +857,8 @@ nav a:hover{
 }
 
 .main{
-	max-width: 68em;
+	/* max-width: 68em; */
+	max-width: 80em;
 	margin: var(--margin-m) auto 0 auto;
 	padding: 0 var(--padding-s);
 }
@@ -876,7 +888,7 @@ nav a:hover{
 .titreProduit{
 	font-weight: bold;
 	overflow: hidden;
-	font-size: 1.167rem;
+	font-size: var(--font-size-m);
 }
 
 .produits{
@@ -900,7 +912,7 @@ nav a:hover{
 	
 	> div{
 		margin: var(--margin-xs) 0;
-		font-size: 1rem;
+		font-size: var(--font-size-s);
 	}
 	
 	img{
@@ -922,7 +934,7 @@ nav a:hover{
 
 .prix {
 	font-weight: 300;
-	font-size: 1rem;
+	font-size: var(--font-size-s);
 }
 
 div :is(.instock, .sold, .occasion, .rare, .commande, .indelivery){
@@ -938,7 +950,7 @@ div :is(.instock, .sold, .occasion, .rare, .commande, .indelivery){
 	position: absolute;
 	top: 0.7em;
 	left: 0.7em;
-	border-radius: 7px;
+	border-radius: var(--border-radius-m);
 	padding: 0em var(--padding-s);
 	color: black;
 	border: 1px solid black;
@@ -983,9 +995,9 @@ div :is(.instock, .sold, .occasion, .rare, .commande, .indelivery){
 
 .overlay-content {
 	background: var(--couleur-background);
-	max-width: 68em;
+	max-width: 80em;
 	max-height: 95vh;
-	border-radius: 8px;
+	border-radius: var(--border-radius-m);
 	position: relative;
 	display: grid;
 	grid-template-columns: 2fr 3fr;
@@ -1118,7 +1130,7 @@ div :is(.instock, .sold, .occasion, .rare, .commande, .indelivery){
 
 #overlay-text p:last-of-type{
 	background: #e5dbd4;
-	border-radius: 4px;
+	border-radius: var(--border-radius-s);
 	width: fit-content;
 	padding: 0.1em var(--padding-s) 0.1em var(--padding-xs);
 	margin: var(--margin-l) 0 var(--margin-m) 0;
@@ -1133,7 +1145,7 @@ div :is(.instock, .sold, .occasion, .rare, .commande, .indelivery){
 	font-size: 1.5em;
 	background: #00000099;
 	color: white;
-	border-radius: 6px;
+	border-radius: var(--border-radius-s);
 	width: 1.5em;
 	text-align: center;
 	height: 1.5em;
@@ -1240,7 +1252,7 @@ tr{
 
 .titreSousTitre{
 	background: var(--couleur-background);
-	border-radius: 5px;
+	border-radius: var(--border-radius-s);
 	width: fit-content;
 	margin: 0 auto;
 	padding: 0.3em 1em;
@@ -1306,7 +1318,7 @@ tr{
 	bottom: 3em;
 	background: rgba(0,0,0,1);
 	padding: 0.5em 1em;
-	border-radius: 5px;
+	border-radius: var(--border-radius-s);
 	box-shadow: 0 6px 18px rgba(0,0,0,0.35);
 	display: flex;
 	align-items: center;
@@ -1316,7 +1328,7 @@ tr{
 	p{
 		margin: 0;
 		color: white;
-		font-size: 1rem;
+		font-size: var(--font-size-s);
 	}
 }
 
@@ -1331,7 +1343,7 @@ tr{
 	color: white;
 	border: none;
 	padding: 0.5em 1em;
-	border-radius: 6px;
+	border-radius: var(--border-radius-s);
 	cursor: pointer;
 }
 	
@@ -1403,7 +1415,7 @@ tr{
 			margin: 0 var(--margin-xs) 0 var(--margin-s);
 		}
 		span{
-			font-size: 1rem;
+			font-size: var(--font-size-s);
 		}
 	}
 	
@@ -1540,7 +1552,7 @@ tr{
 	}
 	
 	.divService .overlayService p{
-		font-size: 1rem;
+		font-size: var(--font-size-s);
 	}
 	
 	.grilleInstrumentsAccessoires{

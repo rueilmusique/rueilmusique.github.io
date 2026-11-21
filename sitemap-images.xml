@@ -180,14 +180,6 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-electriques/e1000_daphne-bleu.avif</image:loc>
-    </image:image>
-    
-    <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-electriques/e1000_cyber-yellow.avif</image:loc>
-    </image:image>
-    
-    <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-electriques/squiercn.avif</image:loc>
     </image:image>
     
@@ -321,6 +313,14 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     
     <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-electriques/vintera60custom_black.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-electriques/e1000_daphne-bleu.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-electriques/e1000_cyber-yellow.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -535,10 +535,6 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/americanacw_faded-black.avif</image:loc>
-    </image:image>
-    
-    <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/fairmountch.avif</image:loc>
     </image:image>
     
@@ -547,15 +543,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/om260ce.avif</image:loc>
-    </image:image>
-    
-    <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/s6.avif</image:loc>
-    </image:image>
-    
-    <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/bar1hm.avif</image:loc>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/000-42.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -563,11 +551,35 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/000-42.avif</image:loc>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/bar1hm.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/cedarantiqueburst.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/roadhouseae_bourbon-burst.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/om260ce.avif</image:loc>
     </image:image>
     
     <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/d28marquis.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/bb27mhseq.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/m15c.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/s6.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -579,15 +591,19 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/bb27mhseq.avif</image:loc>
-    </image:image>
-    
-    <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/bat4mce.avif</image:loc>
     </image:image>
     
     <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/bat2mce.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/bat2m.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/m10ce.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -604,10 +620,6 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     
     <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/legacychcw_faded-black.avif</image:loc>
-    </image:image>
-    
-    <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/m10ce.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -639,10 +651,6 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/roadhouseae_bourbon-burst.avif</image:loc>
-    </image:image>
-    
-    <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/roadhouseae_indigo-burst.avif</image:loc>
     </image:image>
     
@@ -651,19 +659,15 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/m15c.avif</image:loc>
-    </image:image>
-    
-    <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/trescubano.avif</image:loc>
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/cedarantiqueburst.avif</image:loc>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/metropolisncsgeq.avif</image:loc>
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/metropolisncsgeq.avif</image:loc>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/americanacw_faded-black.avif</image:loc>
     </image:image>
     
     <image:image>
