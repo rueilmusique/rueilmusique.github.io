@@ -535,6 +535,10 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
     
     <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/americanapsii_bourbon-burst.avif</image:loc>
+    </image:image>
+    
+    <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/fairmountch.avif</image:loc>
     </image:image>
     
@@ -552,6 +556,14 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     
     <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/bar1hm.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/admatnsce.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/admaindce.avif</image:loc>
     </image:image>
     
     <image:image>
