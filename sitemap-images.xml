@@ -96,11 +96,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-electriques/js300_sea-foam-green.avif</image:loc>
-    </image:image>
-    
-    <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-electriques/vintera60mx_ice-blue-metallic.avif</image:loc>
+        <image:loc>https://rueil-musique.fr/images/guitares-electriques/js400_vintage-yellow.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -188,11 +184,11 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-electriques/js300_sunburst.avif</image:loc>
+        <image:loc>https://rueil-musique.fr/images/guitares-electriques/js300_sea-foam-green.avif</image:loc>
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-electriques/js400_vintage-yellow.avif</image:loc>
+        <image:loc>https://rueil-musique.fr/images/guitares-electriques/js300_sunburst.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -244,19 +240,11 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-electriques/t400_maple-wine-red.avif</image:loc>
-    </image:image>
-    
-    <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-electriques/montrealpremiereltddesertblue.avif</image:loc>
     </image:image>
     
     <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-electriques/lcs5dcmn_natural.avif</image:loc>
-    </image:image>
-    
-    <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-electriques/jj300p90_olympic-white.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -288,7 +276,19 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-electriques/t400_maple-wine-red.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-electriques/jj300p90_olympic-white.avif</image:loc>
+    </image:image>
+    
+    <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-electriques/g61sgpf.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-electriques/vintera60mx_ice-blue-metallic.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -575,10 +575,6 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/om260ce.avif</image:loc>
-    </image:image>
-    
-    <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/d28marquis.avif</image:loc>
     </image:image>
     
@@ -655,15 +651,15 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     </image:image>
     
     <image:image>
-        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/roadhouseae_denim-blue.avif</image:loc>
-    </image:image>
-    
-    <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/roadhouseae_havana-brown.avif</image:loc>
     </image:image>
     
     <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/roadhouseae_indigo-burst.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/roadhouseae_denim-blue.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -704,6 +700,10 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     
     <image:image>
         <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/om250ce.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/guitares-acoustiques/om260ce.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -763,10 +763,6 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     
     <image:image>
         <image:loc>https://rueil-musique.fr/images/pedales-effets/fc21.avif</image:loc>
-    </image:image>
-    
-    <image:image>
-        <image:loc>https://rueil-musique.fr/images/pedales-effets/fc02.avif</image:loc>
     </image:image>
     
     <image:image>
@@ -843,6 +839,10 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     
     <image:image>
         <image:loc>https://rueil-musique.fr/images/pedales-effets/63diamond.avif</image:loc>
+    </image:image>
+    
+    <image:image>
+        <image:loc>https://rueil-musique.fr/images/pedales-effets/fc02.avif</image:loc>
     </image:image>
     
     <image:image>
