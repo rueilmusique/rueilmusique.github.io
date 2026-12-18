@@ -958,6 +958,20 @@ nav a:hover{
 .prix {
 	font-weight: 300;
 	font-size: var(--font-size-s);
+	
+	background: rgb(242, 231, 220);
+	border-radius: 6px;
+	font-weight: bold;
+}
+
+.prixProduit{
+	font-weight: bold;
+}
+
+.statutProduit{
+	margin-top: 4px;
+	font-size: 0.85em;
+	font-weight: normal;
 }
 
 div :is(.instock, .sold, .occasion, .rare, .commande, .indelivery){
